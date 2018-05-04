@@ -1,4 +1,4 @@
-The database_functions.py contains all functions for which affect the [db.json](https://github.com/FabSchilling/WarframePrimeManager/wiki/JSON-files#dbjson) file.
+The database_functions.py contains all functions which affect the [db.json](https://github.com/FabSchilling/WarframePrimeManager/wiki/JSON-files#dbjson) file.
 
 # Functions
 ## def updateDatabase()
