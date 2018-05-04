@@ -5,8 +5,8 @@ The allinone.json is created and mantained by Devove & VoiD_Glitch and You can g
 ## db.json
 db.json is a database file from TinyDB and is generated out of the allinone.json. It containes all the necessary relic data.<br>
 The structure of one entry is: <br>
-`{"name": <name>, "type": <type>, "tier": <tier>, "rarity": <rarity>}` <br>
-e.g. `{"name": "Kronen Prime Blade", "type": "K2", "tier": "Axi", "rarity": "Rare"}`
+`{"name": <name>, "type": <type>, "tier": <tier>, "rarity": <rarity>, "vaulted": <true/false>}` <br>
+e.g. `{"name": "Kronen Prime Blade", "type": "K2", "tier": "Axi", "rarity": "Rare", "vaulted": True}`
 
 ## db_relic.json
 db_relic.json is a database file from TinyDB and is used to store which relics the user has.<br>
